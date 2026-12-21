@@ -10,24 +10,25 @@ Esta rama de trabajo recupera el proyecto original por etapas. La estructura loc
 | `backend/src/auth/auth.controller.ts` | Código completo pegado anteriormente; validar contra versión final |
 | `backend/src/auth/auth.service.ts` | Código completo pegado previamente; la captura final parece traducir errores al español |
 | `backend/src/users/users.repository.ts` | Código pegado en texto al principio del proyecto; validar versión final |
-
 | `backend/src/metrics/metrics.service.ts` | Recuperado de las capturas completas de MetricsService; formato ajustado. |
-
 | `backend/src/metrics/dto/metrics-response.dto.ts` | Código original recibido como texto. |
-
 | `backend/src/metrics/metrics.controller.ts` | Reconstruido de captura completa. |
-
 | `backend/src/metrics/metrics.module.ts` | Reconstruido de captura completa. |
-
 | `backend/src/metrics/metrics.repository.ts` | Código original recibido como texto. |
-
 | `backend/src/metrics/metrics.service.spec.ts` | Código original recibido como texto. |
+
+| `backend/src/notifications/dto/notification-payload.dto.ts` | Reconstruido de captura completa. |
+| `backend/src/notifications/interfaces/notification-channel.interface.ts` | Reconstruido de captura completa. |
+| `backend/src/notifications/entities/notification-delivery.entity.ts` | Reconstruido de captura completa. |
+| `backend/src/notifications/channels/email-notification.channel.ts` | Reconstruido de capturas; se repuso la referencia al ID de pregunta en la línea de log parcialmente recortada. |
+| `backend/src/notifications/notifications.module.ts` | Reconstruido de captura completa. |
 
 ## Pendiente
 
 - Confirmar las versiones finales de los archivos recuperados de capturas y textos anteriores.
 - Incorporar el módulo Users, su entidad, DTO, servicio y el decorador CurrentUser.
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
+- Completar NotificationsService y sus tests.
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
