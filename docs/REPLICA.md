@@ -38,6 +38,11 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 | `backend/src/products/dto/create-product.dto.ts` | Reconstruido de capturas completas; confirmar MaxLength de description. |
 | `backend/src/products/dto/list-products.dto.ts` | Reconstruido de capturas completas; confirmar límite predeterminado de paginación. |
 | `backend/src/products/product.entity.ts` | Reconstruido de capturas completas; confirmar longitud de columna description. |
+| `backend/src/products/products.repository.ts` | Código original recibido como texto. |
+| `backend/src/products/products.seed.ts` | Código original recibido como texto. Carga 70 productos al vendedor más antiguo en el arranque; pendiente decidir si desactivar este comportamiento. |
+| `backend/src/products/products.service.ts` | Reconstruido de captura completa. |
+| `backend/src/products/products.controller.ts` | Reconstruido de captura completa. |
+| `backend/src/products/products.module.ts` | Reconstruido de captura completa. |
 
 ## Pendiente
 
@@ -46,7 +51,7 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
 - Incorporar QuestionPriority y conectar el módulo Notifications con Questions.
 - Verificar el registro global del interceptor de observabilidad y sus tests E2E.
-- Recuperar ProductsController, ProductsModule, ProductsRepository, ProductsService y confirmar ProductsSeed.
+- Decidir si conservar el seed automático original de Products al arrancar.
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
