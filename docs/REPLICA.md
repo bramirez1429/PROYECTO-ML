@@ -32,6 +32,8 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 | `backend/src/orders/entities/order.entity.ts` | Reconstruido de capturas; confirmar longitud de columna status. |
 | `backend/src/orders/orders.service.spec.ts` | Reconstruido de capturas. |
 | `backend/src/orders/orders.repository.ts` | Reconstruido de capturas; confirmar tipo del parámetro status y límite dateTo. |
+| `backend/src/orders/orders.module.ts` | Reconstruido de capturas completas. |
+| `backend/src/orders/orders.service.ts` | Reconstruido de capturas completas; confirmar textos de excepciones y formato de orderNumber. |
 
 ## Pendiente
 
@@ -40,7 +42,7 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
 - Incorporar QuestionPriority y conectar el módulo Notifications con Questions.
 - Verificar el registro global del interceptor de observabilidad y sus tests E2E.
-- Completar OrdersController, OrdersModule y OrdersService.
+- Incorporar OrdersController (faltan líneas 1–12 de la captura).
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
