@@ -21,12 +21,13 @@ Esta rama de trabajo recupera el proyecto original por etapas. La estructura loc
 
 | `backend/src/metrics/metrics.repository.ts` | Código original recibido como texto. |
 
+| `backend/src/metrics/metrics.service.spec.ts` | Código original recibido como texto. |
+
 ## Pendiente
 
 - Confirmar las versiones finales de los archivos recuperados de capturas y textos anteriores.
 - Incorporar el módulo Users, su entidad, DTO, servicio y el decorador CurrentUser.
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
-- Completar los tests del módulo Metrics.
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
