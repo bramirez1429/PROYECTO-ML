@@ -23,6 +23,7 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 | `backend/src/notifications/notifications.module.ts` | Reconstruido de captura completa. |
 | `backend/src/notifications/notifications.service.ts` | Código original recibido como texto. |
 | `backend/src/notifications/notifications.service.spec.ts` | Código original recibido como texto. |
+| `backend/src/observability/http-observability.interceptor.ts` | Código original recibido como texto. |
 
 ## Pendiente
 
@@ -30,6 +31,7 @@ La rama main recupera el proyecto original por etapas. La estructura local de Ne
 - Incorporar el módulo Users, su entidad, DTO, servicio y el decorador CurrentUser.
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
 - Incorporar QuestionPriority y conectar el módulo Notifications con Questions.
+- Verificar el registro global del interceptor de observabilidad y sus tests E2E.
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
