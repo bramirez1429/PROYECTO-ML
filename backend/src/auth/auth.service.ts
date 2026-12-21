@@ -7,7 +7,7 @@ import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcrypt';
 import { QueryFailedError } from 'typeorm';
 import { CreateUserDto } from '../users/dto/create-user.dto';
-import { UsersService } from '../users/users.service';
+import { UsersService } from '../users/users.service.ts';
 import { LoginDto } from './dto/login.dto';
 
 @Injectable()
