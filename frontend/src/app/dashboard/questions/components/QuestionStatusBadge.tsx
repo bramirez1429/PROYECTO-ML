@@ -1,7 +1,9 @@
-import type { FC } from 'react';
-
-const QuestionStatusBadge: FC = () => {
-  return null;
+import type { QuestionStatus } from '../types';
+const labels: Record<QuestionStatus, string> = {
+  OPEN: 'Pendiente',
+  IN_PROGRESS: 'En atención',
+  RESOLVED: 'Resuelta',
 };
-
-export default QuestionStatusBadge;
+export default function QuestionStatusBadge({ status }: { status: QuestionStatus }) {
+  return <span className={`question-badge status-${status.toLowerCase()}`}>{labels[status]}</span>;
+}
