@@ -1,6 +1,6 @@
 import { Transform, Type } from 'class-transformer';
 import { IsIn, IsInt, IsOptional, IsString, Max, MaxLength, Min } from 'class-validator';
-import { PRODUCT_CATEGORIES, ProductCategory } from './create-product.dto';
+import { PRODUCT_CATEGORIES, type ProductCategory } from './create-product.dto';
 
 export class ListProductsDto {
   @IsOptional() @IsString() @MaxLength(120) search?: string;
