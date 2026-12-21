@@ -1,6 +1,6 @@
 # Estado de la réplica
 
-Esta rama de trabajo recupera el proyecto original por etapas. La estructura local de NestJS utiliza `backend/src/`; los archivos de origen se van trasladando a esa estructura.
+La rama main recupera el proyecto original por etapas. La estructura local de NestJS utiliza `backend/src/`; los archivos de origen se van trasladando a esa estructura.
 
 | Archivo | Origen |
 | --- | --- |
@@ -16,19 +16,20 @@ Esta rama de trabajo recupera el proyecto original por etapas. La estructura loc
 | `backend/src/metrics/metrics.module.ts` | Reconstruido de captura completa. |
 | `backend/src/metrics/metrics.repository.ts` | Código original recibido como texto. |
 | `backend/src/metrics/metrics.service.spec.ts` | Código original recibido como texto. |
-
 | `backend/src/notifications/dto/notification-payload.dto.ts` | Reconstruido de captura completa. |
 | `backend/src/notifications/interfaces/notification-channel.interface.ts` | Reconstruido de captura completa. |
 | `backend/src/notifications/entities/notification-delivery.entity.ts` | Reconstruido de captura completa. |
 | `backend/src/notifications/channels/email-notification.channel.ts` | Reconstruido de capturas; se repuso la referencia al ID de pregunta en la línea de log parcialmente recortada. |
 | `backend/src/notifications/notifications.module.ts` | Reconstruido de captura completa. |
+| `backend/src/notifications/notifications.service.ts` | Código original recibido como texto. |
+| `backend/src/notifications/notifications.service.spec.ts` | Código original recibido como texto. |
 
 ## Pendiente
 
 - Confirmar las versiones finales de los archivos recuperados de capturas y textos anteriores.
 - Incorporar el módulo Users, su entidad, DTO, servicio y el decorador CurrentUser.
 - Incorporar los tests y la configuración original de dependencias, SQLite y TypeScript.
-- Completar NotificationsService y sus tests.
+- Incorporar QuestionPriority y conectar el módulo Notifications con Questions.
 - Completar el resto del backend y el frontend.
 
 La réplica todavía está incompleta y no se verificó su compilación. La clave JWT predeterminada que aparece en el módulo de autenticación es un valor de desarrollo del ejemplo original y debe reemplazarse con una configuración segura antes de un despliegue real.
