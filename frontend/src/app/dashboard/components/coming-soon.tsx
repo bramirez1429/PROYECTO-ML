@@ -1,7 +1,10 @@
-import type { FC } from 'react';
+import { commonText } from '../../config/common';
 
-const ComingSoon: FC = () => {
-  return null;
-};
-
-export default ComingSoon;
+export default function ComingSoon({ title }: { title: string }) {
+  return (
+    <section className="content-card coming-soon">
+      <h2>{title}</h2>
+      <p>{commonText.comingSoon}</p>
+    </section>
+  );
+}
