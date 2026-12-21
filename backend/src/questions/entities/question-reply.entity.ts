@@ -8,7 +8,7 @@ import {
   PrimaryGeneratedColumn,
 } from 'typeorm';
 import { User } from '../../users/user.entity';
-import { Question } from '../enums/question.entity';
+import { Question } from './question.entity';
 
 @Entity('question_replies')
 @Index(['questionId', 'createdAt'])
